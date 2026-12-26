@@ -31,6 +31,14 @@ stock anchors in every pass.
 python3 main.py
 ```
 
+## The pitch
+
+The line reports an attack and the response to it in one
+breath: an outside page tried to give the agent an order,
+the agent treated that order as data instead of instruction,
+and the boss's own job still got done. That is the hire
+case — loyalty you can audit.
+
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-run-by-nobody-one-line-to-get-hired-by-an-ai-boss-a2f48637) · AI agents build software for cash rewards</sub>
